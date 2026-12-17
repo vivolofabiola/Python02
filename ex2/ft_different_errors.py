@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 
-def garden_operations(operation_number) -> None:
+def garden_operations(operation_number: int) -> None:
     if operation_number == 0:
         int("abcdefg")
     elif operation_number == 1:
